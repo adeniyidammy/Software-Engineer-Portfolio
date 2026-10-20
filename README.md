@@ -1,86 +1,66 @@
-# Software Engineer Portfolio
+# Damilola Adeniyi — Software Engineer Portfolio
 
-A clean, modern, and responsive portfolio website for software engineers. This portfolio can be hosted for free on GitHub Pages.
+Personal portfolio of Damilola Adeniyi, Software Engineer (.NET). It's a static site (HTML, CSS and a little
+JavaScript) with no build step and no dependencies, so it runs on any free static host.
 
-## Features
+**Sections:** About · Experience · Projects (School Manager and QuoteGen case studies with screenshot
+galleries) · Mentoring & training · Skills · Certifications & education · Contact.
 
-- 🎨 Modern and professional design
-- 📱 Fully responsive (mobile, tablet, desktop)
-- ⚡ Fast and lightweight
-- 🎯 Clean and organized sections:
-  - Hero section with call-to-action
-  - About section
-  - Skills showcase
-  - Projects portfolio
-  - Contact information
-- 🎭 Smooth animations and transitions
-- 🔧 Easy to customize
+## Preview locally
 
-## Quick Start
+Open `index.html` in a browser, or serve the folder so paths behave exactly as they will online:
 
-1. **Clone or fork this repository**
-2. **Customize the content** in `index.html`:
-   - Update the hero title and subtitle
-   - Add your own about description
-   - Update skills with your technologies
-   - Replace project placeholders with your actual projects
-   - Update contact links with your email, GitHub, and LinkedIn
-3. **Deploy to GitHub Pages**:
-   - Go to your repository Settings
-   - Navigate to Pages section
-   - Select the branch to deploy (usually `main` or `master`)
-   - Save and wait for deployment
-
-## Customization Guide
-
-### Personal Information
-Edit `index.html` to update:
-- Hero section: Your name and tagline
-- About section: Your description and background
-- Skills section: Your technical skills
-- Projects section: Your projects with descriptions and links
-- Contact section: Your email, GitHub, and LinkedIn URLs
-
-### Colors and Styling
-Edit `styles.css` to customize:
-- Color scheme (CSS variables in `:root`)
-- Fonts and typography
-- Spacing and layout
-- Animation effects
-
-### Additional Features
-Edit `script.js` to modify:
-- Navigation behavior
-- Scroll animations
-- Interactive elements
-
-## File Structure
-
-```
-├── index.html          # Main HTML file
-├── styles.css          # Stylesheet
-├── script.js           # JavaScript for interactivity
-└── README.md           # Documentation
+```bash
+npx serve .            # or: python -m http.server 8000
 ```
 
-## Hosting on GitHub Pages
+## Deploy (free)
 
-1. Push your changes to GitHub
-2. Go to repository Settings → Pages
-3. Select your deployment branch
-4. Your site will be available at: `https://[username].github.io/[repository-name]/`
+### GitHub Pages
+1. Push this repository to GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
+4. After a minute the site is live at `https://<username>.github.io/<repository>/`.
+   To serve it at `https://<username>.github.io/`, name the repository `<username>.github.io`.
 
-## Technologies Used
+`.nojekyll` is included so GitHub serves the files as they are.
 
-- HTML5
-- CSS3 (with CSS Grid and Flexbox)
-- Vanilla JavaScript
-- No dependencies or build tools required
+### Netlify, Cloudflare Pages or Vercel
+Import the repository and use these settings: **build command** empty, **publish/output directory** `.` (the
+repository root). On Netlify you can also drag the folder onto <https://app.netlify.com/drop>.
 
-## License
+## Project structure
 
-Feel free to use this template for your own portfolio!
+```
+├── index.html                     # All content
+├── styles.css                     # Design tokens, light/dark themes, responsive layout
+├── script.js                      # Theme toggle, mobile menu, galleries/lightbox, contact form
+├── .nojekyll                      # Tells GitHub Pages to skip Jekyll
+└── assets/
+    ├── Damilola-Adeniyi-Resume.pdf
+    └── img/
+        ├── damilola-adeniyi.jpg   # Profile photo
+        ├── favicon.svg
+        └── projects/              # Project screenshots (JPEG)
+```
 
-## Support
+## Updating content
 
-If you find this useful, please ⭐ star the repository!
+- **Text:** edit `index.html`. Each section is a `<section id="...">` with a comment above it.
+- **Résumé:** replace `assets/Damilola-Adeniyi-Resume.pdf` (keep the file name, or update the two links).
+- **Screenshots:** drop new JPEGs in `assets/img/projects/` and update the matching `data-src` and
+  `data-caption` attributes in the project's gallery. About 1440×900 works best for desktop shots and
+  780×1688 for phone shots.
+- **Colours and theme:** the tokens at the top of `styles.css` (`--accent`, `--bg` and so on). Dark-mode
+  values are defined twice: once for the system setting and once for the manual toggle.
+- **Contact form:** with no backend it opens the visitor's email app, pre-filled. To receive messages
+  directly instead, point the form at a service such as Formspree (`<form action="https://formspree.io/f/…" method="POST">`)
+  and remove the submit handler in `script.js`.
+
+## About the project screenshots
+
+The School Manager, QuoteGen and BiWayShop screenshots were taken from local builds of each application
+(BiWayShop from the latest `dev` API and `main` Blazor branches), running against separate demo databases
+filled with fictional schools, students, customers, products and orders. No real customer data appears on
+this site, and BiWayShop's product images are generated illustrations. QuoteGen is also live at
+<https://thequotegen.runasp.net>.
