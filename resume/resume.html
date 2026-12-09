@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Damilola Adeniyi — Software Engineer (.NET) — Résumé</title>
+<!--
+  Source for assets/Damilola-Adeniyi-Resume.pdf. Keep it in step with index.html.
+  Regenerate the PDF with Edge or Chrome (see README, "Résumé").
+  Layout follows the original résumé: photo and sidebar on the left, experience timeline on the right.
+-->
+<style>
+    @page { size: A4; margin: 12mm 13mm 12mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+        --ink: #1a1a1a; --muted: #4a4a4a; --sky: #2f9fdc; --line: #2f8fd6;
+        --dot-fill: #5b8fc9; --dot-ring: #1f3f66; --photo-ring: #4caf50;
+    }
+    body { font-family: Arial, "Segoe UI", Helvetica, sans-serif; font-size: 9.3pt; line-height: 1.36; color: var(--ink); }
+    a { color: inherit; text-decoration: none; }
+
+    /* Page 1: sidebar + main column */
+    .sheet { display: grid; grid-template-columns: 56mm 1fr; column-gap: 9mm; }
+    .page-break { break-before: page; }
+
+    /* Header row */
+    .photo { width: 36mm; height: 36mm; border-radius: 50%; border: 1.6pt solid var(--photo-ring); overflow: hidden; margin-left: 2mm; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .title-block { align-self: center; }
+    h1 { font-size: 25pt; font-weight: 700; color: var(--sky); letter-spacing: -0.01em; line-height: 1.1; }
+    .role-title { font-size: 12pt; font-weight: 700; margin-top: 3pt; }
+    .tagline { color: var(--muted); margin-top: 5pt; font-size: 9.2pt; }
+
+    /* Section headings */
+    h2 { font-size: 9.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin: 11pt 0 5pt; }
+    aside h2:first-child, main > h2:first-child { margin-top: 12pt; }
+
+    /* Sidebar */
+    aside { font-size: 9pt; }
+    aside p { margin-bottom: 5pt; }
+    .label { font-weight: 700; }
+    .detail { margin-bottom: 5pt; }
+    .blue { color: var(--sky); }
+    .detail .link { color: var(--sky); text-decoration: underline; }
+    ul.dots { list-style: none; }
+    ul.dots li { position: relative; padding-left: 12pt; margin-bottom: 3.5pt; font-weight: 700; font-size: 8.9pt; }
+    ul.dots li::before { content: ""; position: absolute; left: 1pt; top: 3pt; width: 5.5pt; height: 5.5pt; border-radius: 50%; background: var(--dot-ring); }
+    ul.dots li span { display: block; font-weight: 400; color: var(--muted); font-size: 8.4pt; }
+
+    /* Timeline (experience, projects, education) */
+    .timeline { position: relative; padding-left: 13pt; }
+    .timeline::before { content: ""; position: absolute; left: 3.2pt; top: 4pt; bottom: 6pt; width: 1.2pt; background: var(--line); }
+    .entry { position: relative; margin-bottom: 8pt; break-inside: avoid; }
+    .entry::before { content: ""; position: absolute; left: -13pt; top: 2pt; width: 7.5pt; height: 7.5pt; border-radius: 50%;
+                     background: var(--dot-fill); border: 1pt solid var(--dot-ring); }
+    .org { color: var(--sky); font-weight: 700; font-size: 10pt; }
+    .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; margin-top: 2pt; }
+    .entry-head h3 { font-size: 9.6pt; font-weight: 700; text-transform: uppercase; }
+    .entry-head .when { white-space: nowrap; font-size: 9pt; }
+    .stack { color: var(--muted); font-size: 8.6pt; margin-top: 1pt; }
+    .entry ul { margin: 3pt 0 0 14pt; }
+    .entry li { margin-bottom: 1.8pt; padding-left: 2pt; }
+
+    /* Page 2: single wide column, same style */
+    .wide { padding-top: 2mm; }
+    .wide h2:first-child { margin-top: 0; }
+    .skills-table { display: grid; grid-template-columns: 42mm 1fr; gap: 2.5pt 8pt; }
+    .skills-table dt { font-weight: 700; }
+    .plain-list { margin: 0 0 0 14pt; }
+    .plain-list li { margin-bottom: 1.8pt; padding-left: 2pt; }
+    .references { margin-top: 12pt; color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- ============ Page 1 ============ -->
+<div class="sheet">
+    <div class="photo"><img src="../assets/img/damilola-adeniyi.jpg" alt="Damilola Adeniyi"></div>
+    <div class="title-block">
+        <h1>Damilola Adeniyi</h1>
+        <p class="role-title">Software Engineer (.NET)</p>
+        <p class="tagline">ERP solutions · B2B web applications · multi-tenant SaaS · .NET Core, MVC, Blazor, SQL Server</p>
+    </div>
+
+    <aside>
+        <h2>About me</h2>
+        <p>
+            Software Engineer with 4+ years in software, building ERP solutions, B2B web apps and multi-tenant
+            SaaS on .NET. I turn customer requirements into secure, well-tested workflows, use GitHub Copilot and
+            Claude from planning to delivery, and mentor junior engineers.
+        </p>
+
+        <h2>Personal details</h2>
+        <p class="detail"><span class="label">ADDRESS:</span> Lagos, Nigeria (open to remote)</p>
+        <p class="detail"><span class="label">EMAIL:</span><br><a class="link" href="mailto:damilolaadeniyi1@gmail.com">damilolaadeniyi1@gmail.com</a></p>
+        <p class="detail"><span class="label">PHONE:</span> <a href="tel:+2348134174312">+234 813 417 4312</a>,<br><a href="tel:+2348143145980">+234 814 314 5980</a></p>
+        <p class="detail"><span class="label">LINKEDIN:</span> <a class="blue" href="https://www.linkedin.com/in/damilola-adeniyi-09208368/">in/damilola-adeniyi-09208368</a></p>
+        <p class="detail"><span class="label">GITHUB:</span> <a class="blue" href="https://github.com/adeniyidammy">github.com/adeniyidammy</a></p>
+
+        <h2>Skills</h2>
+        <ul class="dots">
+            <li>C# / .NET Core</li>
+            <li>.NET Core MVC &amp; Web API</li>
+            <li>Blazor WebAssembly</li>
+            <li>SQL Server (MSSQL) &amp; EF Core</li>
+            <li>ERP &amp; workflow solutions</li>
+            <li>Multi-tenant SaaS &amp; security</li>
+            <li>Automated testing (xUnit)</li>
+            <li>Microsoft Azure</li>
+            <li>Git &amp; GitHub Actions CI/CD</li>
+            <li>GitHub Copilot &amp; Claude</li>
+            <li>Agile development</li>
+        </ul>
+
+        <h2>Certifications</h2>
+        <ul class="dots">
+            <li>Microsoft Azure Developer Associate (AZ-204)</li>
+            <li>Microsoft Azure Fundamentals (AZ-900)</li>
+            <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+            <li>Google Cloud Associate Cloud Engineer</li>
+            <li>GitHub Copilot</li>
+        </ul>
+    </aside>
+
+    <main>
+        <h2>Experience</h2>
+        <div class="timeline">
+            <div class="entry">
+                <p class="org">Wragby Business Solutions and Technologies, Lagos</p>
+                <div class="entry-head"><h3>Software Engineer</h3><span class="when">October 2023 – Present</span></div>
+                <ul>
+                    <li>Develop ERP solutions and B2B web applications on .NET (ASP.NET Core MVC and Web API) for business clients.</li>
+                    <li>Build bespoke workflows tailored to each customer: gather requirements, design the workflow, implement it, and work directly with the customer through rollout and sign-off.</li>
+                    <li>Design and implement the REST API endpoints that power these applications.</li>
+                    <li>Collaborate with designers, project managers and front-end developers to deliver within project deadlines.</li>
+                    <li>Use GitHub Copilot and Claude across the delivery cycle (planning, design, building, refactoring, testing and code review) to ship features faster, reviewing and owning all AI-generated code.</li>
+                    <li>Train and mentor junior engineers and interns through onboarding, pair programming on real tickets, and code reviews that explain the reasoning behind each comment.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <p class="org">Wragby Business Solutions and Technologies, Lagos</p>
+                <div class="entry-head"><h3>Software Engineer Intern</h3><span class="when">September 2022 – October 2023</span></div>
+                <ul>
+                    <li>Contributed to the design, development and testing of .NET Core applications on SQL Server.</li>
+                    <li>Implemented API endpoints for a critical system component.</li>
+                    <li>Identified and resolved bugs affecting performance and stability.</li>
+                    <li>Took part in code reviews and agile sprints, using Git for version control and pull requests.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <p class="org">Datepalm High School</p>
+                <div class="entry-head"><h3>ICT Instructor (Part-time)</h3><span class="when">October 2021 – September 2022</span></div>
+                <ul>
+                    <li>Designed and delivered ICT lessons and practical computer lab sessions.</li>
+                    <li>Gave students technical guidance and introduced programming fundamentals.</li>
+                    <li>Prepared students for future technology challenges and careers.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <p class="org">Self-employed</p>
+                <div class="entry-head"><h3>Software Consultant</h3><span class="when">December 2020 – September 2022</span></div>
+                <ul>
+                    <li>Installed and configured a desktop school management system for client schools.</li>
+                    <li>Trained administrators and staff, and provided ongoing support and maintenance.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- ============ Page 2 ============ -->
+<div class="wide page-break">
+    <h2>Selected projects</h2>
+    <div class="timeline">
+        <div class="entry">
+            <p class="org">QuoteGen · <a href="http://thequotegen.runasp.net/">thequotegen.runasp.net</a></p>
+            <div class="entry-head"><h3>Live multi-tenant SaaS for quotes and invoices</h3><span class="when">ASP.NET Core MVC (.NET 10)</span></div>
+            <p class="stack">C# · EF Core · SQL Server · ASP.NET Identity · QuestPDF · ClosedXML · Cloudinary · GitHub Actions</p>
+            <ul>
+                <li>Quote-to-cash workflow: tokenized customer links to accept or reject quotes, one-click conversion to invoice, part payments, and multi-currency reporting with a stored exchange rate per quote.</li>
+                <li>Tenant isolation through EF Core global query filters; two-step sign-in with an emailed one-time code; invitation-only team members with per-user permissions.</li>
+                <li>SaaS trials, plans and subscription lockout; security headers, rate limiting and an audit trail; 133 automated tests and CI/CD with GitHub Actions.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <p class="org">School Manager · private repository, walkthrough on request</p>
+            <div class="entry-head"><h3>Multi-tenant school operations platform</h3><span class="when">ASP.NET Core 10 API + Blazor</span></div>
+            <p class="stack">C# · Blazor WebAssembly · EF Core 10 · SQL Server · JWT · Paystack · Termii SMS · Claude API · xUnit</p>
+            <ul>
+                <li>Admissions, timetables, attendance, scores, PDF report cards, fees and online payments, and WAEC, NECO and JAMB entries, plus a phone-friendly parent portal.</li>
+                <li>Every query scoped to the school from the JWT; HMAC-verified Paystack webhooks credit each payment exactly once; OTP sign-in, rotating refresh tokens, lockout and rate limiting.</li>
+                <li>AI-drafted report-card remarks for teacher review, with student names redacted first; all-or-nothing Excel/CSV import; 1,151 automated tests.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <p class="org">BiWayShop · private repository, walkthrough on request</p>
+            <div class="entry-head"><h3>E-commerce store</h3><span class="when">ASP.NET Core 8 API + Blazor</span></div>
+            <p class="stack">C# · Blazor WebAssembly · EF Core 8 · SQL Server · Stripe · Hangfire · Serilog · AutoMapper · Cloudinary</p>
+            <ul>
+                <li>Transactional checkout that checks stock, decrements inventory and rolls back on failure; Stripe payments confirmed by signature-verified webhooks.</li>
+                <li>Versioned REST API with 46 endpoints, JWT and refresh tokens, role-protected admin, Hangfire background jobs and structured logging.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>Technical skills</h2>
+    <dl class="skills-table">
+        <dt>Languages &amp; frameworks</dt><dd>C#, .NET Core, ASP.NET Core MVC, ASP.NET Core Web API, Blazor WebAssembly, Razor Pages, Entity Framework Core, LINQ, SignalR, JavaScript, jQuery / Ajax, Bootstrap</dd>
+        <dt>Data</dt><dd>SQL Server (T-SQL), MySQL, EF Core migrations, query performance</dd>
+        <dt>Architecture &amp; security</dt><dd>Layered / clean architecture, Repository &amp; Unit of Work, multi-tenancy, REST API design and versioning, JWT &amp; refresh tokens, role-based access, ASP.NET Identity, background services</dd>
+        <dt>Cloud &amp; DevOps</dt><dd>Microsoft Azure, Google Cloud, GitHub Actions CI/CD, Git &amp; GitHub, IIS / Web Deploy</dd>
+        <dt>Quality &amp; process</dt><dd>xUnit, Moq, integration testing, Swagger / OpenAPI, Postman, code review, Agile / Scrum</dd>
+        <dt>Integrations</dt><dd>Stripe, Paystack, Hangfire, Serilog, AutoMapper, QuestPDF, PDFsharp / MigraDoc, ClosedXML, Cloudinary, MailKit / SMTP, Termii SMS, Claude API</dd>
+        <dt>AI-assisted development</dt><dd>GitHub Copilot and Claude for planning, architecture and workflow design, code generation and refactoring, test writing and code review</dd>
+    </dl>
+
+    <h2>Mentoring &amp; training</h2>
+    <div>
+        <div>
+            <ul class="plain-list">
+                <li>Onboard junior engineers and interns at Wragby: codebase walkthroughs, local setup, team conventions and a well-scoped first task we pair on.</li>
+                <li>Run hands-on sessions on C#, ASP.NET Core Web API, EF Core, SQL Server, REST design and the Git pull-request workflow.</li>
+                <li>Teach responsible use of GitHub Copilot and Claude: faster delivery while still reading, testing and owning every line.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>Education</h2>
+    <div class="timeline">
+        <div class="entry">
+            <p class="org">Kwara State Polytechnic, Ilorin</p>
+            <div class="entry-head"><h3>Higher National Diploma (HND) in Computer Science</h3><span class="when">2014 – 2019</span></div>
+        </div>
+    </div>
+
+    <p class="references">References available on request.</p>
+</div>
+
+</body>
+</html>

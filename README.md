@@ -36,8 +36,10 @@ repository root). On Netlify you can also drag the folder onto <https://app.netl
 ├── styles.css                     # Design tokens, light/dark themes, responsive layout
 ├── script.js                      # Theme toggle, mobile menu, galleries/lightbox, contact form
 ├── .nojekyll                      # Tells GitHub Pages to skip Jekyll
+├── resume/
+│   └── resume.html                # Source for the résumé PDF (A4, print to PDF)
 └── assets/
-    ├── Damilola-Adeniyi-Resume.pdf
+    ├── Damilola-Adeniyi-Resume.pdf  # Generated from resume/resume.html
     └── img/
         ├── damilola-adeniyi.jpg   # Profile photo
         ├── favicon.svg
@@ -47,7 +49,10 @@ repository root). On Netlify you can also drag the folder onto <https://app.netl
 ## Updating content
 
 - **Text:** edit `index.html`. Each section is a `<section id="...">` with a comment above it.
-- **Résumé:** replace `assets/Damilola-Adeniyi-Resume.pdf` (keep the file name, or update the two links).
+- **Résumé:** the PDF at `assets/Damilola-Adeniyi-Resume.pdf` is generated from `resume/resume.html`. Edit the
+  HTML (keep it in step with `index.html`), serve the folder locally, then print it to PDF with Edge or Chrome:
+  `msedge --headless=new --no-pdf-header-footer --print-to-pdf=assets/Damilola-Adeniyi-Resume.pdf http://localhost:8080/resume/resume.html`
+  (or open the page and use *Print → Save as PDF*, A4, no headers and footers).
 - **Screenshots:** drop new JPEGs in `assets/img/projects/` and update the matching `data-src` and
   `data-caption` attributes in the project's gallery. About 1440×900 works best for desktop shots and
   780×1688 for phone shots.
@@ -63,4 +68,4 @@ The School Manager, QuoteGen and BiWayShop screenshots were taken from local bui
 (BiWayShop from the latest `dev` API and `main` Blazor branches), running against separate demo databases
 filled with fictional schools, students, customers, products and orders. No real customer data appears on
 this site, and BiWayShop's product images are generated illustrations. QuoteGen is also live at
-<https://thequotegen.runasp.net>.
+<http://thequotegen.runasp.net/>.

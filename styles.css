@@ -358,6 +358,8 @@ code { font-family: var(--mono); font-size: .85em; background: var(--surface-2);
 .skill-group { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; }
 .skill-group h3 { font-size: 16px; }
 .skill-group .tags { margin-top: 14px; }
+.skill-group-wide { grid-column: 1 / -1; }
+.skill-group-wide p { color: var(--text-2); margin-top: 8px; max-width: 820px; }
 
 .cert-grid { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 40px; }
 .cert { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
